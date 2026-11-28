@@ -130,6 +130,7 @@ Launching on just one platform limits your growth.
 | Platform | Link | Description |
 |----------|------|------------|
 | StartupBase | https://startupbase.io | Startup listing and discovery platform |
+| Startup Buffer | https://startupbuffer.com | Free startup directory with 33,000+ startups by market and country |
 | Startup Fame | https://startupfa.me | Directory for new startups |
 | PitchWall | https://pitchwall.co | Startup showcase platform |
 | CtrlAltCC | https://ctrlalt.cc | Curated startup directory |
