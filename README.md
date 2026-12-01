@@ -157,6 +157,7 @@ Launching on just one platform limits your growth.
 | TinyLaunch | https://tinylaunch.com | Micro startup launch platform |
 | ScoutForge | https://scoutforge.net | Developer tool discovery |
 | LaunchLlama | https://tools.launchllama.co | Launch campaign tracking |
+| TopMac | https://topmac.app | Hand-curated directory where Mac app makers list their apps for free |
 
 ---
 
