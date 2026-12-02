@@ -90,6 +90,7 @@ Launching on just one platform limits your growth.
 | Smol Launch | https://smollaunch.com | Weekly curated startup launches |
 | NextGen Tools | https://nxgntools.com | SEO-focused tool discovery platform |
 | WhatLaunched.Today | https://www.whatlaunched.today | Daily product launch tracking |
+| NewLaunch | https://newlaunch.app | Free daily launch board for makers, new board every day at midnight UTC |
 
 ---
 
