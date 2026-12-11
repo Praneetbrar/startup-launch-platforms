@@ -149,7 +149,7 @@ Launching on just one platform limits your growth.
 
 | Platform | Link | Description |
 |----------|------|------------|
-| PeerPush | https://peerpush.net | Platform for early user traction |
+| PeerPush | https://peerpush.com | Product launch and discovery platform with structured product pages |
 | ProductBurst | https://productburst.com | Quick exposure for new tools |
 | Firsto | https://firsto.co | Indie product launch platform |
 | Top10 | https://top10.tools | Ranked tool discovery site |
