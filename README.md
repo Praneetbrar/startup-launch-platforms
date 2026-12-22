@@ -111,6 +111,7 @@ Launching on just one platform limits your growth.
 | Dang.ai | https://dang.ai | A directory focusing on AI products and startups |
 | JustLaunched | https://justlaunched.fyi | Directory to submit and discover newly launched SaaS products |
 | AISOTools | https://aisotools.com | AI tools directory with free listings plus AI-search visibility monitoring |
+| Awesome AI Startups | https://github.com/nowork-studio/awesome-ai-startups | Curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products) |
 
 ---
 
