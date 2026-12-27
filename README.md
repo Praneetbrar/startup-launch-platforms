@@ -29,6 +29,7 @@
 | [Sidehunt](https://sidehunt.io) | Platform for sharing and exploring side projects |
 | [Product Watch](https://productwatch.io/) | Your Daily Feed of New Tech Products & Startups|
 | [Nick Launches](https://nicklaunches.com/) | Launch platform for builders, AI startups, and SaaS founders. |
+| [RankInPublic](https://rankinpublic.xyz/agents) | Curated SaaS directory & weekly tournament launchpad (DR 55) with keyless Agent API (`/api/agent/submit`, `/llms.txt`). |
 
 
 ---
