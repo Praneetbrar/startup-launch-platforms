@@ -133,6 +133,7 @@ Launching on just one platform limits your growth.
 | Startup Fame | https://startupfa.me | Directory for new startups |
 | PitchWall | https://pitchwall.co | Startup showcase platform |
 | CtrlAltCC | https://ctrlalt.cc | Curated startup directory |
+| Altworthy | https://altworthy.com/submit | Free listings for independent alternatives to Big Tech apps |
 | Twelve Tools | https://twelve.tools | Collection of useful web tools |
 | Tiny Startups | https://tinystartups.com | Indie startup directory |
 | Open Launch | https://openlaunch.io | Discover new products and tools |
