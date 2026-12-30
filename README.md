@@ -111,6 +111,9 @@ Launching on just one platform limits your growth.
 | Dang.ai | https://dang.ai | A directory focusing on AI products and startups |
 | JustLaunched | https://justlaunched.fyi | Directory to submit and discover newly launched SaaS products |
 | AISOTools | https://aisotools.com | AI tools directory with free listings plus AI-search visibility monitoring |
+| Agent Index | https://aiagentindex.com/get-listed/ | Directory of AI agents, agent tools, MCP servers and public APIs; places are paid |
+| itjustclicked | https://itjustclicked.com/get-listed | Shortlists of software, AI tools, agencies and services by the kind of buyer they suit; places are paid |
+| Lister | https://www.lister.ai/companies | Top 10 rankings of AI tools, SaaS and agencies; places are paid |
 
 ---
 
