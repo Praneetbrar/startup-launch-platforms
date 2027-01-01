@@ -73,6 +73,7 @@ Launching on just one platform limits your growth.
 | Peerlist | https://peerlist.io | Emerging platform for dev portfolios and launches |
 | DevHunt | https://devhunt.org | Launch platform built for developers |
 | SaaSHub | https://www.saashub.com | Directory for SaaS discovery and alternatives |
+| AffiliList | https://www.affililist.com/submit | Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs |
 | AlternativeTo | https://alternativeto.net | Popular tool comparison and discovery platform |
 
 ---
