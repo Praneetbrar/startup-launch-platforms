@@ -22,6 +22,7 @@
 | Platform | Description |
 |----------|------------|
 | [Aura++](https://auraplusplus.com) | AI-first launch platform for modern builders |
+| [WhiteLabelSaaS](https://whitelabelsaas.io) | Curated directory of 90+ white-label SaaS platforms for agencies with free verified vendor claims |
 | [Launch Llama](https://tools.launchllama.co/) | AI-native Launch platform, with built in newsletter distribution. |
 | [Earlyhunt](https://earlyhunt.com) | Discover and launch early-stage startups |
 | [Indiehunt](https://indiehunt.io) | Community-driven indie product discovery |
