@@ -29,6 +29,7 @@
 | [Sidehunt](https://sidehunt.io) | Platform for sharing and exploring side projects |
 | [Product Watch](https://productwatch.io/) | Your Daily Feed of New Tech Products & Startups|
 | [Nick Launches](https://nicklaunches.com/) | Launch platform for builders, AI startups, and SaaS founders. |
+| [SponsorRadar](https://www.sponsorradar.io) | Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking |
 
 
 ---
